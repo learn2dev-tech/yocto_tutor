@@ -1,0 +1,38 @@
+
+bitbake tasks
+do_fetch()            SRC_URI=
+do_unpack()
+do_patch()
+do_configure() 
+do_compile()
+do_install()
+
+do_package()
+do_package_qa()
+
+.
+.
+.
+
+
+
+
+
+
+
+Assignents:
+1. upgrade packages like libmodbus_3.1.5.bb to libmodbus_3.1.6.bb
+2. use inc files
+
+3. use inherit for all previous assignments
+      libhello.bb
+      hellomake.bbb
+      hellocmake.bb
+      hellomath.bb
+      helloconf.bb
+      libmodbus.bb
+      mbpoll.bb
+      libiec61850.bb
+
+3. apply patches 
+

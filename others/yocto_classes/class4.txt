@@ -1,0 +1,44 @@
+1. create new rootfs image like core-image-minimal.bb
+	(docs.yoctotutor.com)
+
+2. uboot bb file 
+
+3. linux bb
+
+4. compile yocto for imx6ull
+
+how to write uboot bb file:
+***************************
+DESCRIPTION=""
+LICENSE=""
+LIC_FILES_CHKSUM=""
+SRC_URI=""
+SRCREV=
+
+inherit 
+
+S="${WORKDIR}"
+
+do_compile(){
+}
+
+do_install{
+}
+-----------
+Assignemnets:
+--------------
+1. create new rootfs like core-image-minimal
+IMP note: change MACHINE to beaglebone-yocto in local.conf
+2. create new uboot-new_2024.01.bb
+3. bitbake -c populate_sdk core-image-vconnect
+	ls tmp/deploy/sdk
+
+
+	
+
+
+
+
+
+
+
